@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mocisco</title>
+<meta name="description" content="Mocisco 的公开项目：自托管运维技能、本地诈骗短信鉴定，以及游戏画质自动化测试。">
+<style>
+  :root {
+    --ink: #1d1d1f;
+    --muted: #6e6e73;
+    --faint: #86868b;
+    --line: rgba(0, 0, 0, .08);
+    --card: #fff;
+    --bg: #f5f5f7;
+    --link: #0066cc;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100svh;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+      "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(900px 420px at 50% -80px, #fff, transparent 70%),
+      var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    width: min(920px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 88px 0 72px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(56px, 10vw, 92px);
+    font-weight: 700;
+    letter-spacing: -.04em;
+    line-height: .95;
+  }
+  .lead {
+    max-width: 34em;
+    margin: 18px 0 0;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.55;
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 28px;
+    margin-top: 28px;
+    font-size: 16px;
+  }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h2 {
+    margin: 64px 0 16px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 14px;
+  }
+  article {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 22px 22px 20px;
+    box-shadow: 0 1px 0 rgba(255,255,255,.8) inset;
+  }
+  article h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    letter-spacing: -.02em;
+  }
+  article p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+  article a { display: inline-block; margin-top: 14px; font-size: 14px; }
+  footer {
+    width: min(920px, calc(100% - 40px));
+    margin: 0 auto 28px;
+    color: var(--faint);
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mocisco</h1>
+  <p class="lead">用 AI Agent 管理自己的服务器和自托管服务，并把反复用到的流程做成能复查的工具。</p>
+  <div class="links">
+    <a href="https://github.com/Mocisco">GitHub</a>
+    <a href="mailto:mocisco@mocisco.com">mocisco@mocisco.com</a>
+  </div>
+  <h2>Projects</h2>
+  <div class="grid">
+    <article>
+      <h3>homelab-agent-skills</h3>
+      <p>给 AI Agent 用的自托管运维技能：部署、健康检查、备份、磁盘清理、SSH、Nginx 和证书到期。</p>
+      <a href="https://github.com/Mocisco/homelab-agent-skills">查看仓库</a>
+    </article>
+    <article>
+      <h3>诈骗短信鉴定器</h3>
+      <p>在浏览器本地分析可疑短信，给出风险等级、命中规则和处置建议。内容不会上传。</p>
+      <a href="https://mocisco.github.io/scam-sms-detector/">打开工具</a>
+    </article>
+    <article>
+      <h3>airtest-reports</h3>
+      <p>基于 Airtest 的游戏画质自动化：多设备截图、异常筛选，以及对比报告。</p>
+      <a href="https://github.com/Mocisco/airtest-reports">查看仓库</a>
+    </article>
+  </div>
+</main>
+<footer>© 2026 Mocisco</footer>
+</body>
+</html>
