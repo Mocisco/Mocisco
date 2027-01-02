@@ -1,6 +1,6 @@
 ### Mocisco
 
-我用 AI Agent 管理自己的服务器和自托管服务，把反复用到的运维流程整理成开源技能。
+使用 AI Agent 管理自己的服务器和自托管服务，把反复用到的运维流程整理成开源技能。
 
 I manage my own servers and self-hosted services with AI agents, and turn the runbooks I rely on into open-source skills.
 
